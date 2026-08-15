@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-08-15T15:10:43" hostname="maxime-OptiPlex-990" time="0.495">
+  <properties/>
+  <testcase name="ignoresStaleChargeCheckImmediatelyAfterNatureRuneCast" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.493"/>
+  <testcase name="parsesChargeMessageFromAnyChatType" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.001"/>
+  <testcase name="natureRuneSpellWhitelistMatchesRealSpellNames" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.0"/>
+  <testcase name="parsesChargeMessageFromGameChat" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.001"/>
+  <testcase name="keepsLowChargeWarningFromLooping" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.0"/>
+  <testcase name="natureRuneSpellCostMatchesRuneUsage" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.0"/>
+  <testcase name="savedRuneCountsWithoutReducingCharges" classname="com.bryophytastaffhelper.BryophytaStaffHelperPluginTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
